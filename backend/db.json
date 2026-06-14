@@ -1,0 +1,165 @@
+{
+  "recepti": [
+    {
+      "id": "1",
+      "naslov": "Špageti bolognese",
+      "vrstaObroka": "Kosilo",
+      "kratekOpis": "Klasika italijanske kuhinje z bogato mesno omako.",
+      "sestavine": [
+        "400 g špagetov",
+        "500 g mletega govejega mesa",
+        "1 velika čebula",
+        "2 stroka česna",
+        "400 g pelatov (konzerva)",
+        "2 žlici oljčnega olja",
+        "sol, poper, origano po okusu",
+        "parmezan za serviranje"
+      ],
+      "navodila": "1. V večjem loncu zavrite vodo za testenine in dodajte sol.\n2. V ponvi segrejte olje, dodajte drobno sesekljano čebulo in česen ter pražite, dokler ne postanejo mehki.\n3. Dodajte mlet meso in pražite, dokler ni rjavo.\n4. Dodajte pelate, začinite s soljo, poprom in origanom ter kuhajte na majhnem ognju 20-25 minut.\n5. Medtem skuhajte špagete al dente.\n6. Odcedite testenine, prelijte z omako in potresite s parmezanom."
+    },
+    {
+      "id": "2",
+      "naslov": "Palačinke z Nutello",
+      "vrstaObroka": "Zajtrk",
+      "kratekOpis": "Mehke palačinke, polnjene s kremastim lešnikovim namazom.",
+      "sestavine": [
+        "250 g moke",
+        "2 jajci",
+        "500 ml mleka",
+        "špetlja soli",
+        "1 žlica sladkorja",
+        "2 žlici stopljenega masla",
+        "Nutella za nadev",
+        "sveže sadje (jagode, banane) za okras"
+      ],
+      "navodila": "1. V skledi zmešajte moko, sol in sladkor.\n2. Dodajte jajci in postopoma vlijte mleko, da dobite gladko maso brez grudic.\n3. Vmešajte stopljeno maslo.\n4. Segrejte ponev in jo rahlo namažite z maslom.\n5. Nalijte zajemalko testa in pečite palačinko na obeh straneh do zlato rjave barve.\n6. Palačinke namažite z Nutello, zložite ali zvijte in postrezite s sadjem."
+    },
+    {
+      "id": "3",
+      "naslov": "Pečen losos z brokolijem",
+      "vrstaObroka": "Večerja",
+      "kratekOpis": "Zdrava in hitra večerja z bogatim okusom lososa.",
+      "sestavine": [
+        "2 fileja lososa (po 150-200 g)",
+        "300 g svežega brokolija",
+        "2 žlici oljčnega olja",
+        "1 limona",
+        "2 stroka česna",
+        "sol, poper",
+        "svež koper ali peteršilj za okras"
+      ],
+      "navodila": "1. Pečico segrejte na 200 °C.\n2. Lososove fileje začinite s soljo, poprom, sokom polovice limone in sesekljanim česnom.\n3. Brokoli operite, razdelite na rozete in začinite z oljem, soljo in poprom.\n4. Lososa in brokoli položite na pekač, obložen s peki papirjem.\n5. Pecite 12-15 minut, dokler losos ni pečen.\n6. Postrezite z rezino limone in svežim koprom."
+    },
+    {
+      "id": "4",
+      "naslov": "Tiramisu",
+      "vrstaObroka": "Sladica",
+      "kratekOpis": "Klasična italijanska sladica s kavo in mascarpone kremno.",
+      "sestavine": [
+        "250 g mascarpone sira",
+        "3 jajca (ločena beljake in rumenjake)",
+        "100 g sladkorja",
+        "200 ml močne kave (espresso)",
+        "20-24 piškotov savoiardi",
+        "2 žlici kakava v prahu",
+        "malo ruma ali likerja (neobvezno)"
+      ],
+      "navodila": "1. Pripravite močno kavo in jo ohladite. Po želji dodajte malo ruma.\n2. Rumenjake stepite s sladkorjem, dokler ne postanejo svetli in penasti.\n3. Dodajte mascarpone in nežno premešajte.\n4. Beljake stepite v trd sneg in jih nežno vmešajte v kremno maso.\n5. Hitro potopite piškote v kavo in jih zložite v plitvo posodo.\n6. Prelijte s polovico kreme, ponovite plast piškotov in kreme.\n7. Ohladite vsaj 4 ure (najbolje čez noč). Pred serviranjem potresite s kakavom."
+    },
+    {
+      "id": "5",
+      "naslov": "Humus s tortilja čipsom",
+      "vrstaObroka": "Prigrizek",
+      "kratekOpis": "Kremast humus iz čičerike, idealen za zabave ali hitro malico.",
+      "sestavine": [
+        "1 konzerva čičerike (400 g)",
+        "2 žlici tahinija",
+        "2 stroka česna",
+        "sok 1 limone",
+        "3-4 žlice oljčnega olja",
+        "1/2 žličke kumine",
+        "sol po okusu",
+        "4 tortilje za čips"
+      ],
+      "navodila": "1. Čičeriko odcedite in sperite.\n2. Vse sestavine (čičerika, tahini, česen, limonin sok, olje, kumina, sol) dajte v blender ali multipraktik.\n3. Mešajte, dokler ne dobite gladke kreme. Po potrebi dodajte malo vode.\n4. Humus prestavite v skledo in po želji potresite z malo olja in paprike.\n5. Tortilje narežite na trikotnike, rahlo namažite z oljem in popečite v pečici pri 180 °C 8-10 minut.\n6. Postrezite humus s toplim tortilja čipsom."
+    },
+    {
+      "id": "1781427840931",
+      "naslov": "novi",
+      "vrstaObroka": "",
+      "kratekOpis": "a",
+      "sestavine": [
+        "ena",
+        ""
+      ],
+      "navodila": ""
+    },
+    {
+      "id": "1781430050486",
+      "naslov": "dsafdsaf",
+      "vrstaObroka": "",
+      "kratekOpis": "fdsafsda",
+      "sestavine": [
+        "enaaaaaa",
+        "aaaaaaa"
+      ],
+      "navodila": "fdsafdsaf"
+    },
+    {
+      "id": "1781430202628",
+      "naslov": "a",
+      "vrstaObroka": "",
+      "kratekOpis": "a",
+      "sestavine": [
+        "ena"
+      ],
+      "navodila": "a"
+    },
+    {
+      "id": "1781430206878",
+      "naslov": "",
+      "vrstaObroka": "",
+      "kratekOpis": "",
+      "sestavine": [
+        "ena"
+      ],
+      "navodila": ""
+    },
+    {
+      "id": "1781430274402",
+      "naslov": "adfasf",
+      "vrstaObroka": "",
+      "kratekOpis": "dsaf",
+      "sestavine": [
+        "ena"
+      ],
+      "navodila": "dsaf"
+    },
+    {
+      "id": "1781430281768",
+      "naslov": "fdsa",
+      "vrstaObroka": "",
+      "kratekOpis": "dfsa",
+      "sestavine": [
+        "ena",
+        "saf"
+      ],
+      "navodila": "fda"
+    },
+    {
+      "id": "1781432024841",
+      "naslov": "iiiiiiiiiiii",
+      "vrstaObroka": "vecerja",
+      "kratekOpis": "iiiiiiiiiiiii",
+      "sestavine": [
+        "iiiiiiiiiiiiiiiiii",
+        "ii",
+        "i",
+        "i",
+        "i",
+        "i"
+      ],
+      "navodila": "iiiiiiiiiiiiii"
+    }
+  ]
+}
